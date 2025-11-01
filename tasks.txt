@@ -1,0 +1,83 @@
+  //task 1   
+
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter first number: ");
+        int num1 = int.Parse(Console.ReadLine());
+
+        Console.Write("Enter second number: ");
+        int num2 = int.Parse(Console.ReadLine());
+
+        int sum = num1 + num2;
+        Console.WriteLine("Sum = " + sum);
+    }
+}
+
+
+   //task 2
+
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int[] nums = new int[5];
+
+        for (int i = 0; i < 5; i++)
+        {
+            Console.Write($"Enter number {i}: ");
+            nums[i] = int.Parse(Console.ReadLine());
+            
+        }
+
+        int largest = nums[0];
+        for (int i = 1; i <5 ; i++)
+        {
+            if (nums[i] > largest)
+                largest = nums[i];
+        }
+
+        Console.WriteLine( $"The largest number is: " + largest);
+    }
+}
+
+
+   //task3
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Enter name of student 1: ");
+        string name1 = Console.ReadLine();
+        Console.Write($"Enter grade of {name1}: ");
+        int grade1 = int.Parse(Console.ReadLine());
+
+        Console.Write("Enter name of student 2: ");
+        string name2 = Console.ReadLine();
+        Console.Write($"Enter grade of {name2}: ");
+        int grade2 = int.Parse(Console.ReadLine());
+
+        Console.Write("Enter name of student 3: ");
+        string name3 = Console.ReadLine();
+        Console.Write($"Enter grade of {name3}: ");
+        int grade3 = int.Parse(Console.ReadLine());
+
+        double average = (grade1 + grade2 + grade3) / 3;
+        Console.WriteLine("Average grade = " + average);
+        Console.Write("Students above average: ");
+
+        if (grade1 > average) Console.Write(name1 + " ");
+        if (grade2 > average) Console.Write(name2 + " ");
+        if (grade3 > average) Console.Write(name3 + " ");
+    }
+}
+ 
